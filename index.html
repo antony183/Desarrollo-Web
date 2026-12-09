@@ -4,15 +4,338 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desarrollo Web</title>
+    <title>Sistema de Gestión de una Cooperativa</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f0f4f8;
+        color: #333;
+        line-height: 1.7;
+    }
+
+    header {
+        background: linear-gradient(135deg, #002b49, #0077b6);
+        color: white;
+        text-align: center;
+        padding: 45px 20px;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 36px;
+    }
+
+    header p {
+        font-size: 18px;
+    }
+
+    nav {
+        background-color: #023047;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        padding: 12px 20px;
+        font-weight: bold;
+        border-radius: 6px;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        background-color: #0077b6;
+    }
+
+    main {
+        max-width: 1100px;
+        margin: 30px auto;
+        padding: 20px;
+    }
+
+    section {
+        background-color: white;
+        padding: 30px;
+        margin-bottom: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+        color: #005580;
+        border-bottom: 3px solid #00a8e8;
+        padding-bottom: 10px;
+    }
+
+    h3 {
+        color: #023047;
+    }
+
+    article p {
+        text-align: justify;
+    }
+
+    img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        margin: 25px auto;
+        border-radius: 12px;
+    }
+
+    #servicios ul {
+        list-style: none;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 15px;
+    }
+
+    #servicios li {
+        background-color: #e8f4fa;
+        padding: 20px;
+        border-left: 5px solid #0077b6;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    #servicios li:hover {
+        transform: translateY(-4px);
+        background-color: #d1eaf7;
+    }
+
+    #contacto a {
+        color: #0077b6;
+        text-decoration: none;
+    }
+
+    #contacto a:hover {
+        text-decoration: underline;
+    }
+
+    iframe {
+        display: block;
+        width: 100%;
+        max-width: 800px;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        margin: 20px auto;
+        border-radius: 12px;
+    }
+
+    aside {
+        background-color: #e1f1fa;
+        padding: 25px;
+        border-left: 6px solid #0077b6;
+        border-radius: 10px;
+        margin-bottom: 25px;
+    }
+
+    footer {
+        background-color: #002b49;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+
+    footer p {
+        margin: 5px;
+    }
+
+    @media (max-width: 600px) {
+        header h1 {
+            font-size: 25px;
+        }
+
+        nav a {
+            padding: 8px;
+        }
+
+        main {
+            padding: 10px;
+        }
+
+        section {
+            padding: 20px;
+        }
+    }
+</style>
+
 </head>
 <body>
 
-    <h1>Sistema de Gestión de una Cooperativa</h1>
+    <header>
+        <h1>Sistema de Gestión de una Cooperativa</h1>
+        <p>Innovación, seguridad y confianza financiera</p>
+    </header>
 
-    <h2>Plataforma web para administrar socios, ahorros, créditos y operaciones financieras</h2>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#quienes-somos">Quiénes Somos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
 
-    <h3>Desarrollado por Antony Darío Rodríguez Silvera</h3>
+    <main>
+
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>Bienvenidos a nuestro sistema web diseñado para administrar socios, ahorros, créditos y operaciones financieras de una cooperativa.</p>
+        </section>
+
+<section id="quienes-somos">
+    <h2>Quiénes Somos</h2>
+
+    <article>
+        <p>
+            El Sistema de Gestión de una Cooperativa es un proyecto
+            tecnológico desarrollado con la finalidad de optimizar
+            los procesos administrativos y financieros de las
+            cooperativas de ahorro y crédito. Esta plataforma busca
+            facilitar el registro de socios, la administración de
+            cuentas de ahorro, el control de créditos y el seguimiento
+            de las operaciones financieras.
+        </p>
+
+        <p>
+            Nuestro propósito es contribuir a la transformación digital
+            de las instituciones financieras mediante herramientas
+            tecnológicas que permitan mejorar la eficiencia, seguridad
+            y organización de la información. El sistema está diseñado
+            para ofrecer una experiencia sencilla, accesible y confiable
+            a sus usuarios. Además, busca reducir los procesos manuales,
+            optimizar los tiempos de atención y fortalecer la calidad
+            del servicio proporcionado a los socios, promoviendo la
+            innovación tecnológica y el desarrollo institucional.
+        </p>
+    </article>
+
+<img src="cooperativa.jpg"
+     alt="Sistema de gestión de una cooperativa"
+     width="500">
+
+</section>
+
+<section id="servicios">
+    <h2>Nuestros Servicios</h2>
+
+    <p>El sistema ofrece las siguientes funcionalidades:</p>
+
+    <ul>
+        <li>Registro y administración de socios.</li>
+        <li>Apertura de cuentas de ahorro.</li>
+        <li>Gestión de depósitos y retiros.</li>
+        <li>Administración de créditos.</li>
+        <li>Consulta de saldos y movimientos financieros.</li>
+        <li>Generación de reportes financieros.</li>
+        <li>Control de usuarios y seguridad de la información.</li>
+        <li>Atención y asesoramiento a los socios.</li>
+    </ul>
+</section>
+
+
+<section id="contacto">
+    <h2>Contacto</h2>
+
+    <p>Comunícate con nosotros para obtener más información sobre nuestro sistema.</p>
+
+    <p>
+        <strong>Correo electrónico:</strong>
+        <a href="mailto:contacto@example.com">
+            contacto@example.com
+        </a>
+    </p>
+
+    <p>
+        <strong>Teléfono:</strong> Por definir
+    </p>
+
+    <p>
+        <strong>Dirección:</strong> La Maná, Cotopaxi, Ecuador.
+    </p>
+
+    <h3>Redes sociales</h3>
+
+    <ul>
+        <li>
+            <a href="https://www.facebook.com/" target="_blank">
+                Facebook
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.instagram.com/" target="_blank">
+                Instagram
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.linkedin.com/" target="_blank">
+                LinkedIn
+            </a>
+        </li>
+    </ul>
+</section>
+
+
+<section id="video">
+    <h2>Conoce más sobre las cooperativas</h2>
+
+    <p>
+        En el siguiente video podrás conocer el funcionamiento
+        de las cooperativas de ahorro y crédito en Ecuador.
+    </p>
+
+    <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/UkVkpyLt6e0"
+        title="Cooperativas de ahorro y crédito"
+        style="border: 0;"
+        allowfullscreen>
+    </iframe>
+</section>
+
+
+<aside>
+    <h2>Información adicional</h2>
+
+    <h3>Horarios de atención</h3>
+    <p>Lunes a viernes: 08:00 a 17:00.</p>
+    <p>Sábados: 08:00 a 12:00.</p>
+
+    <h3>Beneficios del sistema</h3>
+    <ul>
+        <li>Mayor eficiencia administrativa.</li>
+        <li>Seguridad de la información financiera.</li>
+        <li>Reducción de los tiempos de atención.</li>
+        <li>Facilidad de acceso a la información.</li>
+    </ul>
+
+    <h3>Recomendaciones de seguridad</h3>
+    <p>No compartas tus contraseñas ni información financiera con terceros.</p>
+</aside>
+
+    </main>
+
+    <footer>
+        <p>Desarrollado por Antony Darío Rodríguez Silvera</p>
+        <p>Desarrollo de Aplicaciones Web - 2026</p>
+    </footer>
 
 </body>
 </html>
